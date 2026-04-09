@@ -39,6 +39,3 @@ let parse s =
   | [ s ] -> s
   | other -> List other
 ;;
-
-let greet name = 
-  print_endline ("hello " ^ name)
