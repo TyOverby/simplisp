@@ -1,0 +1,5 @@
+(library
+ (name simplisp_test)
+ (libraries simplisp core)
+ (inline_tests)
+ (preprocess (pps ppx_jane)))
